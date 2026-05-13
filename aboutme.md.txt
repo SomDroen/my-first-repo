@@ -1,0 +1,13 @@
+# About Me
+
+My name is SomDroen.
+
+I am a student learning GitHub and programming.
+
+## My Interests
+- Python programming
+- Technology
+- AI and coding
+
+## My Goal
+To become better at coding and using GitHub.
